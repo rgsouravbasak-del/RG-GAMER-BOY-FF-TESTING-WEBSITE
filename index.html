@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>RG GAMER BOY FF STORE</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#08090d;--panel:#11131a;--panel2:#171a23;--line:rgba(255,255,255,.09);--red:#ff344f;--red2:#bd102c;--white:#f7f7fb;--muted:#9b9eaa;--gold:#ffcc73}
+html{min-height:100%;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 80% -10%,rgba(198,15,45,.20),transparent 36%),radial-gradient(ellipse at 0% 45%,rgba(53,58,76,.16),transparent 38%),var(--bg);background-attachment:fixed;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+#festivalLayer{pointer-events:none}
+.rg-shell{width:min(1160px,100%);margin:auto;padding:0 24px 80px}
+.rg-topbar{height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line)}
+.rg-brand{display:flex;align-items:center;gap:12px;min-width:0;color:inherit;text-decoration:none}
+.rg-brand-mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#ff5269,#9e0925);box-shadow:0 8px 24px rgba(255,40,68,.25);font-size:17px;font-weight:1000;letter-spacing:-1px}
+.rg-brand-copy{min-width:0}.rg-brand-copy strong{display:block;font-size:13px;letter-spacing:1.5px;font-weight:950}.rg-brand-copy small{display:block;margin-top:4px;color:var(--muted);font-size:9px;letter-spacing:2.1px;font-weight:800}
+.rg-top-actions{display:flex;align-items:center;gap:10px}.rg-status{display:flex;align-items:center;gap:7px;color:#c9cad2;font-size:10px;letter-spacing:1.1px;font-weight:850}.rg-status i{width:7px;height:7px;border-radius:50%;background:#5ce0a0;box-shadow:0 0 12px #5ce0a0}
+.rg-nav{display:flex;align-items:center;gap:7px;padding:14px 0 5px;overflow-x:auto;scrollbar-width:none}.rg-nav::-webkit-scrollbar{display:none}.rg-nav a{flex:0 0 auto;padding:10px 15px;border:1px solid transparent;border-radius:999px;color:#aeb0bb;text-decoration:none;font-size:11px;font-weight:850;letter-spacing:.5px;transition:.18s}.rg-nav a:hover,.rg-nav a.active{color:#fff;border-color:rgba(255,70,92,.36);background:rgba(255,48,75,.10)}
+.page{width:100%;min-width:0;margin:0 auto;padding:24px 0 38px;display:block;text-align:left}
+.page>section{display:block;min-height:65vh;animation:rgReveal .35s ease both}.page>section.hidden{display:none}
+@keyframes rgReveal{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rg-page-head{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:8px 0 24px}.rg-kicker{display:flex;align-items:center;gap:9px;color:#ff8493;font-size:10px;font-weight:950;letter-spacing:2.3px;text-transform:uppercase}.rg-kicker:before{content:"";width:23px;height:2px;background:var(--red);box-shadow:0 0 12px var(--red)}
+.rg-page-title{margin:12px 0 8px;font-size:clamp(27px,5vw,48px);line-height:1.03;letter-spacing:-1.7px;font-weight:1000;text-transform:uppercase;overflow-wrap:anywhere}.rg-page-sub{max-width:620px;margin:0;color:#a8aab5;font-size:13px;line-height:1.7;letter-spacing:.15px}
+.rg-back{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:0 15px;border:1px solid var(--line);border-radius:11px;background:#151720;color:#d9d9e0;font-size:11px;font-weight:900;text-decoration:none;white-space:nowrap;transition:.18s}.rg-back:hover{border-color:rgba(255,67,91,.55);background:#21151c;color:#fff}
+.rg-hero{position:relative;isolation:isolate;overflow:hidden;min-height:290px;padding:clamp(24px,5vw,52px);border:1px solid rgba(255,72,94,.28);border-radius:25px;background:linear-gradient(100deg,rgba(8,9,13,.98) 0%,rgba(12,11,16,.92) 54%,rgba(37,8,17,.74) 100%);box-shadow:0 25px 70px rgba(0,0,0,.32);display:flex;align-items:center;margin:20px 0 30px}
+.rg-hero:before{content:"";position:absolute;z-index:-1;right:-4%;top:-42%;width:58%;height:180%;background:radial-gradient(ellipse,rgba(255,43,72,.28),transparent 65%);transform:rotate(-18deg)}
+.rg-hero:after{content:"RG";position:absolute;z-index:-1;right:4%;bottom:-52px;color:rgba(255,255,255,.035);font-size:clamp(150px,28vw,310px);font-weight:1000;letter-spacing:-22px;line-height:1}
+.rg-hero-content{max-width:620px}.rg-hero-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid rgba(255,93,112,.32);border-radius:7px;background:rgba(255,47,75,.10);color:#ff9aa6;font-size:9px;font-weight:950;letter-spacing:2px}.rg-hero h1{margin:19px 0 10px;font-size:clamp(35px,7vw,68px);font-weight:1000;letter-spacing:-2.8px;line-height:.96;text-shadow:none}.rg-hero h1 span{color:var(--red)}.rg-hero p{max-width:490px;margin:0;color:#b6b6c0;font-size:13px;line-height:1.75}.rg-hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.rg-primary,.rg-ghost{min-height:45px;padding:0 17px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:10px;text-decoration:none;font-size:11px;font-weight:950;letter-spacing:.7px;transition:.18s}.rg-primary{background:linear-gradient(120deg,#ff4059,#bd102c);color:#fff;box-shadow:0 8px 24px rgba(210,15,48,.22)}.rg-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.rg-ghost{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.035);color:#eee}.rg-ghost:hover{border-color:rgba(255,255,255,.32);background:rgba(255,255,255,.07)}
+.rg-section-bar{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:34px 0 16px}.rg-section-bar h2{margin:0;font-size:19px;letter-spacing:-.45px;font-weight:950}.rg-section-bar p{margin:5px 0 0;color:var(--muted);font-size:11px}.rg-section-count{color:#777b87;font-size:10px;font-weight:900;letter-spacing:1.2px}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;width:100%;align-items:stretch}
+.link-btn{position:relative;isolation:isolate;overflow:hidden;min-height:190px;width:100%;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:13px;padding:19px;border:1px solid rgba(255,255,255,.10);border-radius:17px;background:linear-gradient(145deg,#191b23,#101117);color:#fff;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.18);transition:transform .2s,border-color .2s,box-shadow .2s}
+.link-btn:before{content:"";position:absolute;inset:0;z-index:-2;background-image:var(--card-image);background-size:cover;background-position:center;opacity:.25;transition:transform .45s,opacity .25s}.link-btn:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(6,7,11,.98),rgba(7,8,12,.45) 72%,rgba(8,9,13,.18))}
+.link-btn:hover{transform:translateY(-4px);border-color:rgba(255,72,96,.48);box-shadow:0 18px 36px rgba(0,0,0,.32),0 0 25px rgba(255,48,75,.08)}.link-btn:hover:before{transform:scale(1.06);opacity:.38}
+.icon{width:43px;height:43px;flex:0 0 43px;position:absolute;top:16px;left:16px;border:1px solid rgba(255,255,255,.28);border-radius:12px;object-fit:cover;background:#11131a;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.link-text{display:block;width:100%;padding:0;margin:0;font-size:clamp(14px,2vw,18px);line-height:1.25;font-weight:950;letter-spacing:.1px;text-align:left;overflow-wrap:anywhere}.link-btn .rg-card-meta{display:flex;align-items:center;justify-content:space-between;width:100%;color:#a6a8b2;font-size:9px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase}.rg-card-arrow{display:inline-grid;place-items:center;width:27px;height:27px;border:1px solid rgba(255,255,255,.18);border-radius:50%;color:#ff8998;font-size:14px}
+.profile{width:1px;height:1px;position:absolute;opacity:0;pointer-events:none}.subtitle,.section-title{display:none}.back{display:none}
+.rg-bottomline{display:flex;justify-content:space-between;gap:12px;padding:20px 0 8px;border-top:1px solid var(--line);color:#777b86;font-size:9px;letter-spacing:1.1px;font-weight:850;text-transform:uppercase}.rg-bottomline b{color:#c4c5cc}
+#maintenanceOverlay>div{border:1px solid rgba(255,68,90,.45)!important;border-radius:20px!important;background:linear-gradient(145deg,#19131a,#090a0f)!important;box-shadow:0 25px 80px #000c,0 0 30px #ff344f20!important}#maintenanceOverlay h2{color:#ff7183}
+#updateGate{background:rgba(5,6,10,.94)!important;backdrop-filter:blur(15px)}#updateGate>div{border:1px solid rgba(255,76,98,.4)!important;border-radius:22px!important;background:linear-gradient(145deg,#17131a,#0b0c12)!important;box-shadow:0 25px 80px #000d,0 0 34px #ff344f1c!important}#updateGateEyebrow{color:#ff8c9b!important}#updateButton{background:linear-gradient(120deg,#ff4059,#bd102c)!important;border:1px solid rgba(255,130,145,.4)!important;border-radius:11px!important}
+@media(min-width:900px){.rg-shell{padding-inline:34px}.rg-hero{min-height:340px}.links{grid-template-columns:repeat(3,minmax(0,1fr))}.link-btn{min-height:205px}}
+@media(max-width:640px){.rg-shell{padding:0 16px 80px}.rg-topbar{height:68px}.rg-brand-mark{width:38px;height:38px}.rg-status{display:none}.rg-nav{margin:0 -16px;padding:12px 16px 4px}.rg-nav a{padding:9px 12px;font-size:10px}.page{padding-top:17px}.rg-hero{min-height:300px;margin:14px 0 24px;padding:25px 21px;border-radius:19px}.rg-hero h1{font-size:clamp(37px,11vw,56px);letter-spacing:-2px}.rg-hero:after{right:0;bottom:-30px;font-size:175px}.rg-page-head{align-items:flex-start;flex-direction:column}.rg-page-title{font-size:34px}.rg-back{order:-1}.links{grid-template-columns:1fr;gap:12px}.link-btn{min-height:154px;border-radius:15px;padding:17px}.rg-section-bar{margin-top:27px}.rg-bottomline{flex-direction:column}}
+@media(max-width:360px){.rg-shell{padding-inline:12px}.rg-brand-copy strong{font-size:11px}.rg-brand-copy small{font-size:8px}.rg-hero{padding:21px 17px}.rg-hero h1{font-size:35px}.link-btn{min-height:145px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div aria-hidden="false" id="festivalLayer">
+<span class="festival-edge top"></span><span class="festival-edge right"></span>
+<span class="festival-edge bottom"></span><span class="festival-edge left"></span>
+<div id="festivalPageAtmosphere"></div><div id="festivalDecorations"></div>
+</div>
+<div class="rg-shell">
+<header class="rg-topbar">
+<a aria-label="RG GAMER BOY FF Home" class="rg-brand" href="#home"><span class="rg-brand-mark">RG</span><span class="rg-brand-copy"><strong>RG GAMER BOY FF</strong><small>OFFICIAL GAMING HUB</small></span></a>
+<div class="rg-top-actions"><span class="rg-status"><i></i> SYSTEM ONLINE</span><a class="rg-ghost" href="#home" style="min-height:36px;padding:0 12px;font-size:9px">2027 EDITION ↗</a></div>
+</header>
+<nav aria-label="Main navigation" class="rg-nav" id="rgTopNav"><a class="active" href="#home">HOME</a></nav>
+<main class="page" id="rgMainContent"></main>
+<footer class="rg-bottomline"><span>© 2027 <b>RG GAMER BOY FF</b></span><span>INDEPENDENT GAMING PLATFORM · OFFICIAL HUB</span></footer>
+</div>
+<div id="maintenanceOverlay" style="display:none;position:fixed;inset:0;z-index:999999;background:rgba(0,0,0,.97);align-items:center;justify-content:center;padding:24px;text-align:center">
+<div style="max-width:440px;width:100%;border:1px solid #ff2638;border-radius:18px;padding:28px 20px;background:#09090c;box-shadow:0 0 35px #ff263833">
+<div style="font-size:38px;margin-bottom:12px">🛠️</div><h2 style="margin:0 0 12px">WEBSITE IN PROGRESS</h2>
+<p id="maintenanceMessage" style="color:#ddd">The website is temporarily unavailable.</p>
+<div style="font-size:13px;color:#aaa;margin-top:18px">WEBSITE WILL BE BACK IN</div><div id="maintenanceCountdown" style="font-size:32px;font-weight:900;color:#ff5362;margin-top:8px">--:--:--</div>
+</div>
+</div>
+<div aria-labelledby="updateGateTitle" aria-modal="true" id="updateGate" role="dialog" style="display:none;position:fixed;inset:0;z-index:999998;background:rgba(5,7,17,.96);place-items:center;padding:20px;color:#fff;font:15px Arial;overflow:auto">
+<div style="width:min(100%,440px);padding:24px;border:1px solid #555;border-radius:18px;background:#151b2e;text-align:center;box-shadow:0 20px 70px #0009">
+<div id="updateGateEyebrow" style="font-size:12px;letter-spacing:2px;color:#a995ff;font-weight:900">UPDATE SCHEDULED</div><h2 id="updateGateTitle" style="margin:10px 0 16px">Website Update</h2>
+<div id="updateScheduledOnly" style="display:none;text-align:left;background:#0b1122;padding:14px;border-radius:10px;margin:14px 0"><div style="font-size:11px;color:#9eaccb">SCHEDULED RELEASE</div><div id="updateScheduledDateTime" style="font-weight:800;margin-top:6px">—</div><div style="font-size:11px;color:#9eaccb;margin-top:14px">UPDATE AVAILABLE IN</div><div id="updateCountdown" style="font-size:25px;font-weight:900;color:#a995ff;margin-top:5px">--:--:--</div><p style="margin:12px 0 0;color:#cbd5e1;font-size:13px">The website will be available again when the update is released.</p></div>
+<div id="updateReleasedDetails" style="display:none"><div style="display:grid;grid-template-columns:1fr 1fr;gap:9px;text-align:left;margin:14px 0"><div style="background:#0b1122;padding:11px;border-radius:10px"><small style="color:#9eaccb">Release Date</small><div id="updateDate" style="font-weight:800;margin-top:5px">—</div></div><div style="background:#0b1122;padding:11px;border-radius:10px"><small style="color:#9eaccb">Release Time</small><div id="updateTime" style="font-weight:800;margin-top:5px">—</div></div><div style="background:#0b1122;padding:11px;border-radius:10px;grid-column:1/-1"><small style="color:#9eaccb">Update Size</small><div id="updateSize" style="font-weight:800;margin-top:5px">—</div></div></div><p id="updateDescription" style="color:#cbd5e1;text-align:left;white-space:pre-wrap;line-height:1.5"></p><button id="updateButton" style="width:100%;padding:14px;border:0;border-radius:10px;background:#7546ed;color:white;font-weight:900;cursor:pointer" type="button">UPDATE</button><div id="updateProcessing" style="display:none;margin-top:18px;text-align:left"><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px"><b id="updateProcessingLabel">Applying update…</b><span id="updateProcessingPercent">0%</span></div><div style="height:10px;background:#303a55;border-radius:20px;overflow:hidden"><div id="updateProcessingBar" style="height:100%;width:0%;background:linear-gradient(90deg,#7546ed,#d12e75);transition:width .12s linear"></div></div><p id="updateProcessingHint" style="font-size:12px;text-align:center;margin-bottom:0">Please keep this page open until the update completes.</p></div></div>
+</div>
+</div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-app.js";
+import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/13.3.0/firebase-database.js";
+const firebaseConfig = {
+ apiKey:"AIzaSyAQc3Nefy1-4ndquvJAH6uFoZE9jw3eCa",authDomain:"rg-gamer-boy-ff-website-system.firebaseapp.com",
+ databaseURL:"https://rg-gamer-boy-ff-website-system-default-rtdb.asia-southeast1.firebasedatabase.app",
+ projectId:"rg-gamer-boy-ff-website-system",storageBucket:"rg-gamer-boy-ff-website-system.firebasestorage.app",
+ messagingSenderId:"705401797172",appId:"1:705401797172:web:8afbfa27cef04889546861",measurementId:"G-QJQJY6ZQYF"
+};
+const app=initializeApp(firebaseConfig); const db=getDatabase(app);
+const DEFAULT_DATA={settings:{title:"RG GAMER BOY FF",subtitle:"RG GAMER BOY FF OFFICIAL STORE",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/06f4503e-65e4-46d0-9789-9cc210142673.png",backgroundImage:""},sections:[
+{id:"home",title:"RG GAMER BOY FF OFFICIAL STORE",subtitle:"RG GAMER BOY FF OFFICIAL STORE",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/06f4503e-65e4-46d0-9789-9cc210142673.png",cards:[
+{label:"FF PRIVATE SERVER 2020",url:"#page2",image:"https://i.supaimg.com/ae2eabab-8f08-412c-8c6c-301dfeea666d/eb1e3838-2759-4117-8693-ac33c9d03ed5.jpg"},
+{label:"FREE FIRE 2019",url:"#page3",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/5bd3531d-adfe-4831-895d-8f1dceaeedf4.jpg"},
+{label:"SIGMAX PRIVATE SERVER 2026",url:"#page4",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/e222c272-2cf7-4017-850c-4db6904f745a.jpg"},
+{label:"JOIN YOUR DISCORD",url:"https://discord.gg/8WJDCEGZDs",image:"https://cdn.simpleicons.org/discord/5865F2",target:"_blank"}]},
+{id:"page1",title:"RG GAMER BOY FF STORE VIP",subtitle:"RG GAMER BOY FF STORE VIP",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/0ac792d3-7e67-45ad-9c20-29abf2fbd838.png",cards:[
+{label:"DOWNLOAD FF PRIVATE SERVER 2022 VIP",url:"https://sb1274042-glitch.github.io/RG-GAMER-BOY-FF-STORE-/",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/a9995aac-a6f1-423c-b591-d513dea45b32.png"},
+{label:"FF PRIVATE SERVER KEYS 2022 VIP",url:"https://register.samosasmobiles.dpdns.org/get-key?ref=sm",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/ec34d95f-a85f-4fba-b302-7bf3e8929ac2.png"},
+{label:"FF PRIVATE SERVER REGISTER ACCOUNT 2022 VIP",url:"https://register.samosasmobiles.dpdns.org/",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/1711607f-e161-49c2-8594-f9aafcb1e22f.png"}]},
+{id:"page2",title:"RG GAMER BOY FF STORE",subtitle:"RG GAMER BOY FF STORE 2020 LINK",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/06f4503e-65e4-46d0-9789-9cc210142673.png",cards:[
+{label:"DOWNLOAD FF PRIVATE SERVER 2020",url:"https://rggamerboyff.github.io/RG-GAMER-BOY-FF-STORE-/",image:"https://i.supaimg.com/ae2eabab-8f08-412c-8c6c-301dfeea666d/eb1e3838-2759-4117-8693-ac33c9d03ed5.jpg"},
+{label:"FF PRIVATE SERVER KEYS 2020",url:"https://register.nostalgicffindia.online/get-key?ref=sm",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/778bceee-5986-4107-9096-70e25d29a3ef.png"},
+{label:"FF PRIVATE SERVER REGISTER ACCOUNT 2020",url:"https://register.nostalgicffindia.online/",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/778bceee-5986-4107-9096-70e25d29a3ef.png"},
+{label:"MANAGE YOUR ACCOUNT",url:"https://register.nostalgicffindia.online/dashboard",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/778bceee-5986-4107-9096-70e25d29a3ef.png"}]},
+{id:"page3",title:"FREE FIRE 2019",subtitle:"FREE FIRE 2019",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/06f4503e-65e4-46d0-9789-9cc210142673.png",cards:[{label:"FREE FIRE 2019",url:"https://gofile.io/d/8a847c58-6269-4385-a792-9d306c148c0d",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/5bd3531d-adfe-4831-895d-8f1dceaeedf4.jpg",target:"_blank"}]},
+{id:"page4",title:"RG GAMER BOY FF STORE",subtitle:"RG GAMER BOY FF STORE SIGMAX",profileImage:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/06f4503e-65e4-46d0-9789-9cc210142673.png",cards:[{label:"SIGMAX PRIVATE SERVER",url:"https://drive.google.com/file/d/1z_xAav69UYOvSDsAR6UiqzEVJsex3t3w/view",image:"https://i.supaimg.com/d9c7f586-ce17-4c79-9667-6ede2824ff5b/e222c272-2cf7-4017-850c-4db6904f745a.jpg",target:"_blank"}]}],maintenance:{enabled:false,endAt:0,message:"The website is temporarily unavailable."},update:{enabled:false,releaseAt:0,date:"",time:"",size:"",description:"",version:0,buttonText:"UPDATE",processingMs:3500}};
+const normalizeProfileUrl=u=>String(u||"").replace('9667-7ede2824ff5b','9667-6ede2824ff5b');
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(data){
+ const settings=data.settings||DEFAULT_DATA.settings;
+ document.title=(settings.title||"RG GAMER BOY FF")+" | Official Gaming Hub";
+ document.body.style.backgroundImage=settings.backgroundImage?`url(${JSON.stringify(String(settings.backgroundImage))})`:"";
+ const main=document.querySelector('main.page');
+ const nav=document.getElementById('rgTopNav');
+ main.innerHTML='';
+ const sections=Array.isArray(data.sections)?data.sections:[];
+ const homeId=sections.some(s=>s.id==='home')?'home':(sections[0]?.id||'home');
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ nav.innerHTML=sections.map((s,i)=>`<a href="#${encodeURIComponent(s.id)}" data-nav-id="${esc(s.id)}">${esc((s.id==='home'?'HOME':s.title||s.id).toUpperCase())}</a>`).join('');
+ sections.forEach((section,index)=>{
+  const sec=document.createElement('section');sec.id=section.id;sec.className=index===0?'':'hidden';
+  const isHome=section.id===homeId;
+  const cards=Array.isArray(section.cards)?section.cards:[];
+  const cardMarkup=cards.map((card,i)=>{
+   const url=String(card.url||'#');const external=!url.startsWith('#');
+   const image=String(card.image||'').replace(/["\\]/g,'');
+   return `<a class="link-btn" href="${esc(url)}" ${card.target==='_blank'?'target="_blank" rel="noopener noreferrer"':''} style="--card-image:url('${esc(image)}')">
+    <img class="icon" src="${esc(image)}" alt="" loading="lazy" onerror="this.style.display='none'">
+    <span class="link-text">${esc(card.label||'OPEN LINK')}</span>
+    <span class="rg-card-meta"><span>${external?'EXTERNAL DESTINATION':'EXPLORE SECTION'} · ${String(i+1).padStart(2,'0')}</span><span class="rg-card-arrow">↗</span></span>
+   </a>`;
+  }).join('');
+  const title=section.title||settings.title||'RG GAMER BOY FF';
+  const subtitle=section.subtitle||settings.subtitle||'Explore the official gaming hub';
+  const profile=section.profileImage||settings.profileImage||DEFAULT_DATA.settings.profileImage;
+  sec.innerHTML=`${isHome?`
+   <div class="rg-hero"><div class="rg-hero-content"><span class="rg-hero-tag">✦ THE 2027 EVOLUTION</span><h1>PLAY. EXPLORE.<br><span>LEVEL UP.</span></h1><p>${esc(subtitle)}. Your destination for gaming releases, classic editions, guides and community updates.</p><div class="rg-hero-cta"><a class="rg-primary" href="#${esc(sections.find(s=>s.id!=='home')?.id||homeId)}">EXPLORE COLLECTION <span>↗</span></a><a class="rg-ghost" href="https://discord.gg/8WJDCEGZDs" target="_blank" rel="noopener noreferrer">JOIN COMMUNITY</a></div></div></div>
+   <div class="rg-section-bar"><div><h2>Explore the Hub</h2><p>Choose a collection and discover what's inside</p></div><span class="rg-section-count">${String(cards.length).padStart(2,'0')} FEATURED LINKS</span></div>`:`
+   <div class="rg-page-head"><div><div class="rg-kicker">RG GAMER BOY FF · COLLECTION</div><h1 class="rg-page-title">${esc(title)}</h1><p class="rg-page-sub">${esc(subtitle)}</p></div><a class="rg-back" href="#${esc(homeId)}">← BACK TO HOME</a></div>
+   <div class="rg-section-bar"><div><h2>Available Links</h2><p>Choose an item to continue</p></div><span class="rg-section-count">${String(cards.length).padStart(2,'0')} ITEMS</span></div>`}
+   <div class="links">${cardMarkup||'<div class="rg-empty">No links are available in this section yet.</div>'}</div>`;
+  // Keep legacy profile and title metadata available to existing content structure without showing the old layout.
+  const hiddenMeta=document.createElement('div');hiddenMeta.className='hidden';hiddenMeta.innerHTML=`<img class="profile" src="${esc(profile)}" alt="Profile"><div class="subtitle">${esc(subtitle)}</div><div class="section-title">${esc(title)}</div>`;sec.appendChild(hiddenMeta);
+  main.appendChild(sec);
+ });
+ function route(){const id=decodeURIComponent(location.hash.replace('#',''))||homeId;const found=[...main.querySelectorAll(':scope > section')].some(s=>s.id===id);main.querySelectorAll(':scope > section').forEach(s=>s.classList.toggle('hidden',s.id!==(found?id:homeId)));nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.dataset.navId===(found?id:homeId)));applyFestivalPage((found?id:homeId)===homeId?'home':(found?id:homeId));}
+ window.removeEventListener('hashchange',window.__siteRoute||(()=>{}));window.__siteRoute=route;window.addEventListener('hashchange',route);route();
+ renderUpdate(data.update||{});renderMaintenance(data.maintenance||{});renderFestival(data.festival||{});
+}
+function syncPageLock(){
+ const maintenanceVisible=document.getElementById('maintenanceOverlay').style.display==='flex';
+ const updateVisible=document.getElementById('updateGate').style.display==='grid';
+ document.body.style.overflow=(maintenanceVisible||updateVisible)?'hidden':'';
+}
+let updateTimer=null;
+let activeUpdateConfig=null;
+function formatScheduledDateTime(ts){return new Date(ts).toLocaleString('en-IN',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'})+' IST';}
+function cleanUpdateField(value,fallback){const v=String(value??'').trim();return !v||v.toUpperCase()==='UNKNOWN'?fallback:v;}
+function renderUpdate(u){
+ const gate=document.getElementById('updateGate');if(updateTimer)clearInterval(updateTimer);activeUpdateConfig=u||{};
+ const version=Number(activeUpdateConfig.version||activeUpdateConfig.releaseAt||1),seen=Number(localStorage.getItem('rg_store_update_seen_version')||0);
+ if(!activeUpdateConfig.enabled||version<=seen){gate.style.display='none';syncPageLock();return;}
+ gate.style.display='grid';syncPageLock();const releaseAt=Number(activeUpdateConfig.releaseAt||0);
+ const scheduledOnly=document.getElementById('updateScheduledOnly'),releasedDetails=document.getElementById('updateReleasedDetails');
+ const tick=()=>{const waiting=releaseAt>Date.now()&&activeUpdateConfig.mode!=='now';if(waiting){document.getElementById('updateGateEyebrow').textContent='UPDATE SCHEDULED';document.getElementById('updateGateTitle').textContent='Website Update';scheduledOnly.style.display='block';releasedDetails.style.display='none';document.getElementById('updateScheduledDateTime').textContent=formatScheduledDateTime(releaseAt);const sec=Math.max(0,Math.floor((releaseAt-Date.now())/1000)),d=Math.floor(sec/86400),h=Math.floor(sec%86400/3600),m=Math.floor(sec%3600/60),ss=sec%60;document.getElementById('updateCountdown').textContent=(d?d+'d ':'')+[h,m,ss].map(n=>String(n).padStart(2,'0')).join(':');syncPageLock();return;}
+ document.getElementById('updateGateEyebrow').textContent='NEW UPDATE AVAILABLE';document.getElementById('updateGateTitle').textContent='Website Update';scheduledOnly.style.display='none';releasedDetails.style.display='block';const fallback=formatScheduledDateTime(releaseAt||Date.now()),parts=fallback.split(',');document.getElementById('updateDate').textContent=cleanUpdateField(activeUpdateConfig.date,parts[0]);document.getElementById('updateTime').textContent=cleanUpdateField(activeUpdateConfig.time,parts.slice(1).join(',').trim());document.getElementById('updateSize').textContent=cleanUpdateField(activeUpdateConfig.size,'Not specified');document.getElementById('updateDescription').textContent=cleanUpdateField(activeUpdateConfig.description,'A new website update is available.');syncPageLock();};
+ tick();updateTimer=setInterval(tick,1000);
+ const button=document.getElementById('updateButton');button.onclick=async()=>{if(releaseAt>Date.now())return;button.disabled=true;button.style.opacity='.65';button.textContent='PROCESSING…';document.getElementById('updateProcessing').style.display='block';const bar=document.getElementById('updateProcessingBar'),pct=document.getElementById('updateProcessingPercent'),label=document.getElementById('updateProcessingLabel');bar.style.width='0%';pct.textContent='0%';label.textContent='Applying update…';const duration=Math.max(1000,Math.min(Number(activeUpdateConfig.processingMs)||10000,600000)),started=Date.now();await new Promise(resolve=>{const step=()=>{const ratio=Math.min(1,(Date.now()-started)/duration);bar.style.width=(ratio*100)+'%';pct.textContent=Math.floor(ratio*100)+'%';if(ratio>=1){clearInterval(timer);resolve();}};const timer=setInterval(step,100);step();});localStorage.setItem('rg_store_update_seen_version',String(version));label.textContent='Update Complete';pct.textContent='100%';document.getElementById('updateProcessingHint').textContent='Update completed. Reloading the latest website content…';button.textContent='COMPLETED';setTimeout(()=>location.reload(),650);};
+}
+let maintenanceTimer=null;
+function renderMaintenance(m){const overlay=document.getElementById('maintenanceOverlay');if(maintenanceTimer)clearInterval(maintenanceTimer);const tick=()=>{const left=Number(m.endAt||0)-Date.now();if(!m.enabled||left<=0){overlay.style.display='none';syncPageLock();return;}overlay.style.display='flex';syncPageLock();document.getElementById('maintenanceMessage').textContent=m.message||'The website is temporarily unavailable.';const sec=Math.floor(left/1000),h=Math.floor(sec/3600),min=Math.floor(sec%3600/60),s=sec%60;document.getElementById('maintenanceCountdown').textContent=[h,min,s].map(n=>String(n).padStart(2,'0')).join(':');};tick();maintenanceTimer=setInterval(tick,1000);}
+
+let festivalTimer=null, festivalConfig=null, festivalAudio=null;
+function playFestivalSound(type){
+ try{
+  const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+  if(!festivalAudio)festivalAudio=new C();
+  const c=festivalAudio;
+  const play=()=>{
+   const now=c.currentTime;
+   const notes=type==='winter'?[880,1174,1480]:[180,130,95];
+   notes.forEach((hz,i)=>{const o=c.createOscillator(),g=c.createGain();o.type=type==='winter'?'sine':'triangle';o.frequency.setValueAtTime(hz,now+i*.12);if(type==='halloween')o.frequency.exponentialRampToValueAtTime(Math.max(55,hz*.62),now+i*.12+.19);g.gain.setValueAtTime(.0001,now+i*.12);g.gain.exponentialRampToValueAtTime(type==='winter'?.13:.16,now+i*.12+.025);g.gain.exponentialRampToValueAtTime(.0001,now+i*.12+.27);o.connect(g);g.connect(c.destination);o.start(now+i*.12);o.stop(now+i*.12+.29);});
+  };
+  if(c.state==='suspended')c.resume().then(play).catch(()=>{});else play();
+ }catch(e){console.warn('Festival sound unavailable',e);}
+}
+function applyFestivalPage(id){
+ const layer=document.getElementById('festivalLayer');if(!layer)return;
+ document.body.classList.toggle('festival-winter',layer.classList.contains('winter'));document.body.classList.toggle('festival-halloween',layer.classList.contains('halloween'));
+ [...layer.classList].filter(x=>x.startsWith('page-')).forEach(x=>layer.classList.remove(x));
+ layer.classList.add('page-'+String(id||'home').replace(/[^a-z0-9_-]/gi,''));
+ const atmosphere=document.getElementById('festivalPageAtmosphere');if(atmosphere){const wantsSnow=layer.classList.contains('winter')&&['home','page1','page2','page4'].includes(id);const existing=atmosphere.querySelectorAll('.snowdrift').length;if(layer.dataset.festivalPage===id&&existing===(wantsSnow?2:0))return;atmosphere.querySelectorAll('.snowdrift').forEach(x=>x.remove());if(wantsSnow){const top=document.createElement('div');top.className='snowdrift top';const bottom=document.createElement('div');bottom.className='snowdrift bottom';atmosphere.append(top,bottom);}layer.dataset.festivalPage=id;}
+}
+function festivalBurst(x,y,kind){
+ const layer=document.getElementById('festivalLayer'),b=document.createElement('span');b.className='festival-burst';b.textContent=kind==='scary'?'💥':kind==='snow'?'❄️':'✨';b.style.left=x+'px';b.style.top=y+'px';layer.appendChild(b);setTimeout(()=>b.remove(),700);
+}
+function renderFestival(config){
+ const layer=document.getElementById('festivalLayer'),decor=document.getElementById('festivalDecorations');
+ festivalConfig=config||{};if(festivalTimer)clearInterval(festivalTimer);
+ decor.innerHTML='';layer.className='';
+ const tick=()=>{
+  const active=!!config?.enabled&&Number(config.endAt)>Date.now()&&(config.type==='halloween'||config.type==='winter');
+  if(!active){layer.className='';document.body.classList.remove('festival-winter','festival-halloween');decor.innerHTML='';return;}
+  layer.classList.add('active',config.type);
+  const visible=document.querySelector('main.page > section:not(.hidden)');applyFestivalPage(visible?.id||'home');
+  if(!decor.childElementCount){
+   if(config.type==='halloween'){
+    const items=[['🎃','scary',5,12],['👻','ghost',18,27],['🎃','cute',84,17],['🦇','bat',93,45],['🎃','cute',5,77],['🕸️','web',90,82],['🎃','scary',80,69]];
+    items.forEach(([emoji,kind,left,top],i)=>{const b=document.createElement('button');b.type='button';b.className='festival-object pumpkin';b.textContent=emoji;b.setAttribute('aria-label','Tap Halloween decoration for sound');b.style.left=left+'%';b.style.top=top+'%';b.style.animationDelay=(i*.22)+'s';b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();playFestivalSound('halloween');const r=b.getBoundingClientRect();festivalBurst(r.left+r.width/2,r.top+r.height/2,kind);if(kind==='scary'){b.textContent='💨';setTimeout(()=>b.remove(),500);}else{const original=emoji;b.textContent=kind==='cute'?'🌟':'✨';setTimeout(()=>{if(b.isConnected)b.textContent=original;},700);}});decor.appendChild(b);});
+   }else{
+    const snow=document.createElement('div');snow.style.cssText='position:absolute;inset:0;overflow:hidden;pointer-events:none';for(let i=0;i<46;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=i%5===0?'❄':'•';f.style.left=(Math.random()*100)+'%';f.style.fontSize=(9+Math.random()*16)+'px';f.style.animationDuration=(5+Math.random()*8)+'s';f.style.animationDelay=(-Math.random()*10)+'s';snow.appendChild(f);}decor.appendChild(snow);
+    const currentPage=document.querySelector('main.page > section:not(.hidden)')?.id||'home';( ['home','page2'].includes(currentPage) ? [['☃️',4,23],['⛄',90,18],['☃️',5,76],['⛄',91,77]] : [] ).forEach(([emoji,left,top],i)=>{const b=document.createElement('button');b.type='button';b.className='festival-object snowman';b.textContent=emoji;b.setAttribute('aria-label','Tap snowman for winter bell sound');b.style.left=left+'%';b.style.top=top+'%';b.style.animationDelay=(i*.4)+'s';b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();playFestivalSound('winter');const r=b.getBoundingClientRect();festivalBurst(r.left+r.width/2,r.top+r.height/2,'snow');b.textContent=b.textContent==='☃️'?'⛄':'☃️';});decor.appendChild(b);});
+   }
+  }
+ };
+ tick();festivalTimer=setInterval(tick,1000);
+}
+
+onValue(ref(db,'rgStoreSite/siteData'),snap=>{const data=snap.val()||{};const merged={...DEFAULT_DATA,...data,settings:{...DEFAULT_DATA.settings,...(data.settings||{})},sections:Array.isArray(data.sections)?data.sections:DEFAULT_DATA.sections,maintenance:{...DEFAULT_DATA.maintenance,...(data.maintenance||{})},update:{...DEFAULT_DATA.update,...(data.update||{})},festival:{enabled:false,type:'',endAt:0,...(data.festival||{})}};render(merged);},err=>{console.error('Firebase read error:',err);render(DEFAULT_DATA);});
+</script>
+<!-- RG Assistant chat: isolated from Firebase-rendered main content -->
+<style>
+#rgAiWidget{position:fixed;right:18px;bottom:18px;z-index:99990;font-family:Arial,Helvetica,sans-serif;color:#fff}
+#rgAiLauncher{width:64px;height:64px;padding:0;border:2px solid #9c72ff;border-radius:50%;background:#09090f;box-shadow:0 0 0 4px #8b5cf633,0 8px 28px #000b;overflow:hidden;cursor:pointer;display:grid;place-items:center}
+#rgAiLauncher img{width:100%;height:100%;object-fit:cover}
+#rgAiPanel{position:absolute;right:0;bottom:78px;width:min( min(390px, calc(100vw - 28px)), 390px);height:min(590px, calc(100dvh - 115px));min-height:360px;display:none;flex-direction:column;overflow:hidden;border:1px solid #6545a5;border-radius:20px;background:#0b0b12;box-shadow:0 18px 60px #000d,0 0 30px #8b5cf622}
+#rgAiPanel.open{display:flex}
+#rgAiHead{display:flex;align-items:center;gap:11px;padding:13px 14px;background:linear-gradient(135deg,#21123b,#10101a);border-bottom:1px solid #32254a}
+#rgAiHead img{width:39px;height:39px;border-radius:50%;object-fit:cover;border:1px solid #a78bfa}
+#rgAiHeadText{min-width:0;flex:1}#rgAiHeadText strong{display:block;font-size:15px}#rgAiHeadText small{display:block;color:#b6a6d8;font-size:11px;margin-top:3px}
+#rgAiClose{width:34px;height:34px;border:0;border-radius:10px;background:#ffffff12;color:#fff;font-size:21px;cursor:pointer}
+#rgAiMessages{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:12px;overscroll-behavior:contain}
+.rg-ai-row{display:flex;flex-direction:column;max-width:92%;gap:6px}.rg-ai-row.user{align-self:flex-end;align-items:flex-end}.rg-ai-row.assistant{align-self:flex-start;align-items:flex-start}
+.rg-ai-bubble{padding:10px 12px;border-radius:15px;font-size:14px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.rg-ai-row.user .rg-ai-bubble{background:linear-gradient(135deg,#7041c7,#4e2c91);border:1px solid #9b72e8;border-bottom-right-radius:5px}
+.rg-ai-row.assistant .rg-ai-bubble{background:#171720;border:1px solid #30303c;border-bottom-left-radius:5px}
+.rg-ai-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.rg-ai-action{border:1px solid #393443;border-radius:9px;background:#15131d;color:#ddd;padding:6px 9px;font-size:11px;cursor:pointer}.rg-ai-action:active{transform:scale(.97)}.rg-ai-action.active{border-color:#a78bfa;background:#39245c;color:#fff}
+#rgAiTyping{display:none;align-self:flex-start;color:#bca8e8;font-size:12px;padding:2px 5px}#rgAiTyping.show{display:block}
+#rgAiComposer{padding:11px;border-top:1px solid #30263e;background:#101018;display:flex;align-items:flex-end;gap:8px}
+#rgAiInput{flex:1;min-width:0;max-height:100px;min-height:43px;resize:none;border:1px solid #403650;border-radius:13px;background:#08080d;color:#fff;padding:11px 12px;font:14px Arial;outline:none}#rgAiInput:focus{border-color:#9b72e8}
+#rgAiMic{height:43px;min-width:43px;border:1px solid #7656aa;border-radius:12px;background:#211733;color:#fff;font-size:17px;cursor:pointer}#rgAiMic.listening{background:#7f2635;border-color:#ff7187}#rgAiMic:disabled{opacity:.5;cursor:not-allowed}
+#rgAiSend{height:43px;min-width:48px;border:0;border-radius:12px;background:linear-gradient(135deg,#8b5cf6,#6334b5);color:#fff;font-size:17px;font-weight:900;cursor:pointer}#rgAiSend:disabled{opacity:.5;cursor:wait}
+#rgAiHint{padding:0 12px 9px;color:#827b90;font-size:10px;background:#101018}
+@media(max-width:480px){#rgAiWidget{right:12px;bottom:12px}#rgAiLauncher{width:58px;height:58px}#rgAiPanel{right:-2px;bottom:70px;width:calc(100vw - 24px);height:min(590px,calc(100dvh - 95px));min-height:330px;border-radius:17px}}
+@media(prefers-reduced-motion:reduce){#rgAiWidget *{scroll-behavior:auto!important;transition:none!important}}
+
+/* 2027 assistant skin — UI only; original chat markup, script and Worker URL remain intact */
+#rgAiWidget{font-family:Inter,ui-sans-serif,system-ui,sans-serif!important}
+#rgAiLauncher{border:1px solid rgba(255,113,132,.7)!important;background:linear-gradient(145deg,#ff4059,#a90c28)!important;box-shadow:0 10px 30px #000a,0 0 0 5px #ff344f20!important}
+#rgAiPanel{border:1px solid #73313e!important;border-radius:20px!important;background:#0c0e14!important;box-shadow:0 25px 80px #000d,0 0 34px #ff344f20!important}
+#rgAiHead{background:linear-gradient(110deg,#32121c,#15151d 70%)!important;border-bottom:1px solid #4b2630!important}
+#rgAiHead img{border-color:#ff5269!important;box-shadow:0 0 0 3px #ff344f20!important}
+#rgAiHeadText small{color:#ff9aa6!important}
+#rgAiClose{border:1px solid #ffffff20!important;background:#ffffff0c!important;border-radius:10px!important}
+#rgAiMessages{background:radial-gradient(ellipse at 50% 0%,#24101855,transparent 55%)!important}
+.rg-ai-row.user .rg-ai-bubble{background:linear-gradient(130deg,#f33b55,#a70c28)!important;border:1px solid #ff819255!important}
+.rg-ai-row.assistant .rg-ai-bubble{background:#191b23!important;border:1px solid #343744!important}
+#rgAiComposer{background:#11131a!important;border-top:1px solid #30323c!important}
+#rgAiInput{background:#080a10!important;border:1px solid #3c3e4b!important;border-radius:12px!important;font-family:inherit!important}
+#rgAiInput:focus{border-color:#ff5269!important;box-shadow:0 0 0 3px #ff344f20!important}
+#rgAiMic{background:#24131a!important;border:1px solid #79404a!important;border-radius:11px!important}
+#rgAiSend{background:linear-gradient(130deg,#ff4059,#b40d2a)!important;border-radius:11px!important}
+#rgAiHint{background:#11131a!important;color:#858894!important}
+</style>
+<div id="rgAiWidget">
+<section aria-hidden="true" aria-label="RG Assistant chat" id="rgAiPanel">
+<header id="rgAiHead"><img alt="" src="https://i.supaimg.com/cc740f2b-876c-4dd7-bbf2-16d636413b82/42358242-d8eb-4606-a875-28e9b53a59ce.png"/><div id="rgAiHeadText"><strong>RG Assistant</strong><small>Online</small></div><button aria-label="Close chat" id="rgAiClose" type="button">×</button></header>
+<div aria-live="polite" id="rgAiMessages"><div class="rg-ai-row assistant"><div class="rg-ai-bubble">Hello! I'm RG Assistant. How can I help you?</div></div></div>
+<div id="rgAiTyping">RG Assistant is typing…</div>
+<form id="rgAiComposer"><textarea aria-label="Message" id="rgAiInput" maxlength="4000" placeholder="Message RG Assistant…" rows="1"></textarea><button aria-label="Start voice input" id="rgAiMic" title="Speak" type="button">🎙</button><button aria-label="Send message" id="rgAiSend" type="submit">➤</button></form>
+<div id="rgAiHint">Voice uses your device's preferred available voice for the reply language.</div>
+</section>
+<button aria-expanded="false" aria-label="Open RG Assistant chat" id="rgAiLauncher" type="button"><img alt="RG Assistant" src="https://i.supaimg.com/cc740f2b-876c-4dd7-bbf2-16d636413b82/42358242-d8eb-4606-a875-28e9b53a59ce.png"/></button>
+</div>
+<script>
+(()=>{
+ const WORKER_URL='https://rg-gamer-boy-ff-official-ai.rggamerboyff72.workers.dev/';
+ const root=document.getElementById('rgAiWidget');if(!root)return;
+ const panel=document.getElementById('rgAiPanel'),launcher=document.getElementById('rgAiLauncher'),closeBtn=document.getElementById('rgAiClose');
+ const messages=document.getElementById('rgAiMessages'),form=document.getElementById('rgAiComposer'),input=document.getElementById('rgAiInput'),sendBtn=document.getElementById('rgAiSend'),typing=document.getElementById('rgAiTyping'),micBtn=document.getElementById('rgAiMic');
+ const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+ const getSpeechLanguage=()=>{const prefs=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en-US']).map(x=>String(x).toLowerCase());const hi=prefs.find(x=>x.startsWith('hi'));if(hi)return 'hi-IN';const pt=prefs.find(x=>x.startsWith('pt'));if(pt)return 'pt-BR';const en=prefs.find(x=>x.startsWith('en'));return en?(en==='en-gb'?'en-GB':'en-US'):'en-US';};
+ let recognition=null,listening=false;
+ const stopListening=()=>{if(recognition&&listening){try{recognition.stop();}catch(e){}}listening=false;micBtn.classList.remove('listening');micBtn.textContent='🎙';micBtn.setAttribute('aria-label','Start voice input');};
+ if(!SpeechRecognition){micBtn.disabled=true;micBtn.title='Voice input is not supported in this browser';}
+ else{micBtn.addEventListener('click',()=>{if(listening){stopListening();return;}try{recognition=new SpeechRecognition();recognition.lang=getSpeechLanguage();recognition.continuous=false;recognition.interimResults=false;recognition.maxAlternatives=1;recognition.onstart=()=>{listening=true;micBtn.classList.add('listening');micBtn.textContent='■';micBtn.setAttribute('aria-label','Stop voice input');};recognition.onresult=e=>{const spoken=e.results?.[0]?.[0]?.transcript||'';if(spoken){input.value=(input.value?input.value+' ':'')+spoken;input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();}};recognition.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')document.getElementById('rgAiHint').textContent='Microphone permission was denied. Allow microphone access in your browser settings.';else if(e.error==='no-speech')document.getElementById('rgAiHint').textContent='No speech detected. Please try again.';else document.getElementById('rgAiHint').textContent='Voice input stopped. Please try again.';};recognition.onend=()=>{listening=false;micBtn.classList.remove('listening');micBtn.textContent='🎙';micBtn.setAttribute('aria-label','Start voice input');};recognition.start();}catch(e){stopListening();document.getElementById('rgAiHint').textContent='Could not start the microphone. Check browser permission.';}});}
+ let busy=false,activeUtterance=null;
+ const stopVoice=()=>{
+  if('speechSynthesis'in window)window.speechSynthesis.cancel();
+  activeUtterance=null;
+  messages.querySelectorAll('[data-voice-active="1"]').forEach(b=>{b.textContent='🔊 Play voice';b.removeAttribute('data-voice-active');});
+ };
+ const openChat=()=>{panel.classList.add('open');panel.setAttribute('aria-hidden','false');launcher.setAttribute('aria-expanded','true');setTimeout(()=>input.focus(),80);};
+ const closeChat=()=>{panel.classList.remove('open');panel.setAttribute('aria-hidden','true');launcher.setAttribute('aria-expanded','false');stopVoice();};
+ launcher.addEventListener('click',()=>panel.classList.contains('open')?closeChat():openChat());closeBtn.addEventListener('click',closeChat);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.classList.contains('open'))closeChat();});
+ function addMessage(role,text){
+  const row=document.createElement('div');row.className='rg-ai-row '+role;
+  const bubble=document.createElement('div');bubble.className='rg-ai-bubble';bubble.textContent=text;row.appendChild(bubble);
+  if(role==='assistant'){
+   const actions=document.createElement('div');actions.className='rg-ai-actions';
+   const voice=document.createElement('button');voice.type='button';voice.className='rg-ai-action';voice.textContent='🔊 Play voice';
+   voice.addEventListener('click',()=>{
+    if(!('speechSynthesis'in window)){voice.textContent='Voice unavailable';return;}
+    if(activeUtterance===voice){stopVoice();voice.textContent='🔊 Play voice';return;}
+    stopVoice();messages.querySelectorAll('[data-voice-active="1"]').forEach(b=>{b.textContent='🔊 Play voice';b.removeAttribute('data-voice-active');});
+    const utterance=new SpeechSynthesisUtterance(text);
+    // Respect the device/browser's preferred voice where it exposes one.
+    // Prefer a default voice for the reply language, then a default voice,
+    // then any voice matching the reply language as a fallback.
+    const lang=text.match(/[\u0900-\u097F]/)?'hi-IN':text.match(/[\u0980-\u09FF]/)?'bn-IN':'en-IN';
+    utterance.lang=lang;
+    const synth=window.speechSynthesis;
+    const chooseVoice=()=>{
+      const available=synth.getVoices()||[];
+      const normalized=lang.toLowerCase();
+      const langMatches=v=>(v.lang||'').toLowerCase()===normalized;
+      const prefixMatches=v=>(v.lang||'').toLowerCase().startsWith(normalized.split('-')[0]);
+      const chosen=available.find(v=>v.default&&langMatches(v))
+        ||available.find(v=>v.default)
+        ||available.find(langMatches)
+        ||available.find(prefixMatches);
+      if(chosen) utterance.voice=chosen;
+    };
+    chooseVoice();
+    // Some browsers populate their voice list asynchronously.
+    if(!synth.getVoices().length){
+      const onVoices=()=>{chooseVoice();synth.removeEventListener('voiceschanged',onVoices);};
+      synth.addEventListener('voiceschanged',onVoices);
+    }
+    utterance.rate=1;
+    utterance.pitch=1;
+    activeUtterance=voice;voice.dataset.voiceActive='1';voice.textContent='■ Stop voice';
+    utterance.onend=utterance.onerror=()=>{if(activeUtterance===voice){activeUtterance=null;voice.textContent='🔊 Play voice';voice.removeAttribute('data-voice-active');}};
+    synth.speak(utterance);
+   });
+   const like=document.createElement('button');like.type='button';like.className='rg-ai-action';like.textContent='👍 Like';
+   const dislike=document.createElement('button');dislike.type='button';dislike.className='rg-ai-action';dislike.textContent='👎 Dislike';
+   like.addEventListener('click',()=>{like.classList.toggle('active');if(like.classList.contains('active'))dislike.classList.remove('active');});
+   dislike.addEventListener('click',()=>{dislike.classList.toggle('active');if(dislike.classList.contains('active'))like.classList.remove('active');});
+   actions.append(voice,like,dislike);row.appendChild(actions);
+  }
+  messages.appendChild(row);messages.scrollTop=messages.scrollHeight;return row;
+ }
+ function extractReply(data){
+  if(typeof data==='string'){
+   try{return extractReply(JSON.parse(data));}catch{return data;}
+  }
+  if(data&&typeof data==='object'){
+   for(const key of ['reply','response','text','answer','output','message'])if(typeof data[key]==='string'&&data[key].trim())return data[key].trim();
+   const candidate=data.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('\n');if(candidate)return candidate;
+   const nested=data.data||data.result;if(nested)return extractReply(nested);
+  }
+  return '';
+ }
+ async function sendMessage(value){
+  const message=value.trim();if(!message||busy)return;
+  stopVoice();addMessage('user',message);input.value='';input.style.height='auto';busy=true;sendBtn.disabled=true;typing.classList.add('show');messages.scrollTop=messages.scrollHeight;
+  try{
+   const response=await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8','Accept':'application/json'},body:JSON.stringify({message})});
+   const raw=await response.text();let data;try{data=JSON.parse(raw);}catch{data=raw;}
+   if(!response.ok){const detail=extractReply(data)||('HTTP '+response.status);throw new Error(detail);}
+   const reply=extractReply(data);if(!reply)throw new Error('The Worker replied, but no readable answer was found in its response.');
+   addMessage('assistant',reply);
+  }catch(error){addMessage('assistant','Sorry, I could not get a reply. '+(error?.message||'Please try again.'));}
+  finally{busy=false;sendBtn.disabled=false;typing.classList.remove('show');input.focus();}
+ }
+ form.addEventListener('submit',e=>{e.preventDefault();stopListening();sendMessage(input.value);});
+ input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit();}});
+ input.addEventListener('input',()=>{input.style.height='auto';input.style.height=Math.min(input.scrollHeight,100)+'px';});
+ window.addEventListener('pagehide',()=>{stopVoice();stopListening();});
+})();
+</script>
+</body>
+</html>
